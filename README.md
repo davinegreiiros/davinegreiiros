@@ -7,7 +7,7 @@
 ## 🙋 About Me
 
 - 📱 Flutter Developer focado em **Clean Architecture, BLoc/Cubit e GoRouter**
-- 🏥 Alocado na **Unimed Fortaleza** via Unitech — HealthTech no dia a dia
+- 🏥 Trabalhando como Dev Pleno na **Makro Engenharia** 
 - 🔧 Background em QA (testes manuais, automação, Postman, Kibana) que uso como diferencial no dev
 - 🌐 Explorando backend com **NestJS + GraphQL + MongoDB** e Clean Architecture
 - 📦 Paixão por arquitetura de software escalável e boas práticas de engenharia
